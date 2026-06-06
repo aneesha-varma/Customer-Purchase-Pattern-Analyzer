@@ -1,0 +1,101 @@
+Customer_ID,Customer_Name,Age,Gender,City,Region,Occupation,Product_Category,Product_Name,Purchase_Date,Quantity_Purchased,Unit_Price,Total_Purchase_Value,Payment_Method,Purchase_Channel,Customer_Segment,Loyalty_Status,Discount_Used,Purchase_Frequency,Last_Purchase_Date
+C001,Customer_1,24,Male,Delhi,North,Manager,Electronics,Bluetooth Speaker,2025-02-05,2,2028,4056,Cash,Online,Premium,Gold,Yes,Low,2025-03-10
+C002,Customer_2,35,Male,Mumbai,West,Teacher,Fashion,Jacket,2025-05-31,2,3879,7758,Cash,Store,Regular,Gold,Yes,Medium,2025-06-07
+C003,Customer_3,20,Female,Delhi,North,Manager,Home Decor,Lamp,2025-03-09,3,3017,9051,UPI,Store,Premium,Bronze,No,High,2025-04-18
+C004,Customer_4,23,Male,Pune,West,Engineer,Fashion,Handbag,2025-03-16,1,2066,2066,Cash,Store,Regular,Bronze,No,Low,2025-04-09
+C005,Customer_5,33,Male,Pune,West,Doctor,Fashion,T-Shirt,2025-05-17,1,1601,1601,Cash,Store,Budget,Bronze,Yes,High,2025-06-07
+C006,Customer_6,22,Male,Mumbai,West,Manager,Fashion,Handbag,2025-03-10,3,3486,10458,Debit Card,Online,Budget,Silver,No,High,2025-04-09
+C007,Customer_7,34,Female,Bangalore,South,Manager,Grocery,Snacks Pack,2025-05-18,2,4798,9596,Cash,Store,Premium,Gold,No,Low,2025-07-06
+C008,Customer_8,42,Female,Mumbai,West,Manager,Electronics,Smart Watch,2025-01-17,2,3658,7316,Cash,Store,Budget,Gold,Yes,High,2025-03-15
+C009,Customer_9,47,Male,Chennai,South,Designer,Grocery,Rice Pack,2025-02-10,3,3761,11283,Debit Card,Online,Budget,Gold,No,High,2025-03-15
+C010,Customer_10,18,Female,Hyderabad,South,Doctor,Fashion,T-Shirt,2025-05-16,2,4618,9236,UPI,Online,Regular,Silver,Yes,Low,2025-06-01
+C011,Customer_11,26,Female,Delhi,North,Manager,Electronics,Power Bank,2025-02-02,1,4563,4563,Credit Card,Store,Budget,Bronze,No,Low,2025-04-03
+C012,Customer_12,46,Male,Hyderabad,South,Teacher,Grocery,Coffee,2025-05-13,3,3788,11364,Credit Card,Online,Regular,Gold,Yes,High,2025-05-28
+C013,Customer_13,39,Male,Mumbai,West,Manager,Electronics,Earbuds,2025-01-09,2,752,1504,Credit Card,Store,Budget,Silver,Yes,High,2025-01-18
+C014,Customer_14,24,Female,Ahmedabad,West,Student,Fashion,Jacket,2025-01-25,4,1759,7036,Cash,Store,Regular,Bronze,Yes,High,2025-03-08
+C015,Customer_15,30,Male,Delhi,North,Manager,Electronics,Power Bank,2025-03-05,3,1095,3285,Cash,Online,Regular,Gold,No,Medium,2025-03-21
+C016,Customer_16,23,Male,Delhi,North,Teacher,Home Decor,Lamp,2025-01-04,1,4628,4628,Cash,Store,Regular,Gold,No,Low,2025-01-15
+C017,Customer_17,45,Female,Kolkata,East,Teacher,Electronics,Power Bank,2025-03-15,3,3927,11781,Credit Card,Store,Premium,Gold,Yes,High,2025-04-05
+C018,Customer_18,21,Male,Mumbai,West,Teacher,Electronics,Power Bank,2025-02-10,5,4550,22750,UPI,Online,Budget,Gold,No,Low,2025-04-08
+C019,Customer_19,51,Female,Hyderabad,South,Student,Electronics,Earbuds,2025-05-25,4,4981,19924,Credit Card,Store,Premium,Silver,No,Low,2025-07-07
+C020,Customer_20,57,Male,Chennai,South,Engineer,Home Decor,Cushion,2025-04-28,1,276,276,Credit Card,Store,Premium,Silver,Yes,Low,2025-05-22
+C021,Customer_21,18,Female,Chennai,South,Designer,Fashion,Jacket,2025-05-16,5,2678,13390,UPI,Online,Regular,Gold,Yes,High,2025-06-21
+C022,Customer_22,31,Female,Bangalore,South,Manager,Grocery,Cooking Oil,2025-03-29,5,1925,9625,Cash,Store,Premium,Gold,No,Medium,2025-04-01
+C023,Customer_23,53,Female,Mumbai,West,Manager,Grocery,Snacks Pack,2025-04-24,3,1523,4569,UPI,Online,Premium,Bronze,Yes,High,2025-04-27
+C024,Customer_24,41,Male,Pune,West,Student,Fashion,Jacket,2025-03-20,2,542,1084,Credit Card,Online,Budget,Gold,No,High,2025-05-16
+C025,Customer_25,19,Male,Kolkata,East,Designer,Fashion,Shoes,2025-04-16,2,1650,3300,Debit Card,Store,Budget,Bronze,Yes,Medium,2025-04-27
+C026,Customer_26,47,Female,Delhi,North,Student,Home Decor,Lamp,2025-02-21,4,2022,8088,Credit Card,Online,Premium,Bronze,Yes,Medium,2025-03-15
+C027,Customer_27,52,Female,Chennai,South,Engineer,Electronics,Bluetooth Speaker,2025-04-13,3,4373,13119,UPI,Store,Premium,Bronze,No,Low,2025-04-20
+C028,Customer_28,42,Male,Kolkata,East,Student,Grocery,Cooking Oil,2025-01-30,4,4389,17556,UPI,Store,Premium,Bronze,Yes,Medium,2025-02-27
+C029,Customer_29,37,Female,Delhi,North,Student,Grocery,Cooking Oil,2025-05-10,1,2660,2660,Cash,Store,Budget,Gold,Yes,Medium,2025-06-22
+C030,Customer_30,37,Female,Kolkata,East,Teacher,Fashion,T-Shirt,2025-01-01,4,4688,18752,Cash,Store,Regular,Silver,No,High,2025-01-15
+C031,Customer_31,23,Male,Ahmedabad,West,Designer,Fashion,Handbag,2025-03-27,3,4422,13266,Debit Card,Online,Premium,Gold,Yes,Low,2025-04-12
+C032,Customer_32,42,Female,Ahmedabad,West,Doctor,Electronics,Power Bank,2025-02-19,4,4915,19660,Credit Card,Online,Budget,Bronze,Yes,Low,2025-04-10
+C033,Customer_33,53,Male,Kolkata,East,Engineer,Fashion,Shoes,2025-01-13,5,4005,20025,Cash,Online,Regular,Bronze,No,Medium,2025-02-22
+C034,Customer_34,33,Female,Kolkata,East,Manager,Home Decor,Wall Art,2025-03-08,4,3886,15544,Cash,Online,Regular,Silver,Yes,High,2025-03-27
+C035,Customer_35,26,Male,Hyderabad,South,Teacher,Grocery,Cooking Oil,2025-01-21,3,4624,13872,Cash,Online,Budget,Gold,Yes,Medium,2025-02-17
+C036,Customer_36,42,Male,Pune,West,Manager,Home Decor,Vase,2025-04-18,1,1894,1894,Cash,Store,Premium,Silver,No,Medium,2025-06-12
+C037,Customer_37,49,Male,Kolkata,East,Doctor,Fashion,Jacket,2025-04-22,2,2435,4870,Debit Card,Store,Budget,Gold,No,Low,2025-06-01
+C038,Customer_38,47,Male,Mumbai,West,Engineer,Home Decor,Lamp,2025-02-04,1,3711,3711,Debit Card,Store,Regular,Gold,No,Medium,2025-02-26
+C039,Customer_39,19,Male,Kolkata,East,Student,Grocery,Coffee,2025-05-01,3,870,2610,Credit Card,Online,Budget,Gold,Yes,Low,2025-05-14
+C040,Customer_40,54,Male,Mumbai,West,Doctor,Fashion,Shoes,2025-01-30,2,4079,8158,Debit Card,Store,Premium,Bronze,Yes,Low,2025-02-19
+C041,Customer_41,30,Male,Delhi,North,Manager,Electronics,Bluetooth Speaker,2025-04-12,5,3274,16370,Credit Card,Online,Budget,Silver,Yes,High,2025-06-02
+C042,Customer_42,59,Female,Mumbai,West,Engineer,Grocery,Coffee,2025-05-10,3,764,2292,Cash,Store,Premium,Silver,No,High,2025-07-07
+C043,Customer_43,57,Female,Ahmedabad,West,Doctor,Fashion,Jacket,2025-03-11,2,4474,8948,Cash,Store,Regular,Gold,Yes,Medium,2025-05-07
+C044,Customer_44,19,Female,Ahmedabad,West,Student,Fashion,Jacket,2025-03-28,5,3304,16520,Credit Card,Store,Premium,Silver,No,Medium,2025-04-15
+C045,Customer_45,49,Male,Chennai,South,Designer,Electronics,Smart Watch,2025-04-15,1,2177,2177,Cash,Store,Regular,Gold,Yes,Medium,2025-04-30
+C046,Customer_46,53,Female,Kolkata,East,Doctor,Fashion,T-Shirt,2025-05-02,5,3223,16115,Debit Card,Store,Budget,Silver,No,Medium,2025-05-19
+C047,Customer_47,29,Male,Hyderabad,South,Teacher,Electronics,Smart Watch,2025-05-18,3,1179,3537,Cash,Store,Budget,Bronze,No,Low,2025-07-11
+C048,Customer_48,18,Male,Hyderabad,South,Student,Grocery,Snacks Pack,2025-03-19,3,1669,5007,UPI,Online,Budget,Silver,Yes,High,2025-05-14
+C049,Customer_49,48,Female,Ahmedabad,West,Student,Electronics,Earbuds,2025-05-01,5,2529,12645,Credit Card,Online,Regular,Silver,Yes,Low,2025-05-27
+C050,Customer_50,37,Male,Ahmedabad,West,Teacher,Electronics,Earbuds,2025-05-25,2,1422,2844,UPI,Store,Budget,Bronze,Yes,High,2025-06-19
+C051,Customer_51,54,Male,Ahmedabad,West,Manager,Home Decor,Cushion,2025-03-20,5,3712,18560,UPI,Online,Budget,Gold,No,High,2025-03-26
+C052,Customer_52,18,Female,Bangalore,South,Doctor,Fashion,Shoes,2025-02-10,5,814,4070,Cash,Store,Premium,Gold,No,High,2025-03-01
+C053,Customer_53,25,Male,Ahmedabad,West,Designer,Electronics,Smart Watch,2025-04-19,3,1820,5460,Credit Card,Store,Premium,Gold,Yes,Low,2025-06-09
+C054,Customer_54,43,Female,Chennai,South,Manager,Grocery,Coffee,2025-03-19,1,4039,4039,Cash,Store,Premium,Bronze,Yes,Medium,2025-05-06
+C055,Customer_55,55,Male,Pune,West,Designer,Grocery,Rice Pack,2025-05-28,1,2075,2075,Debit Card,Online,Premium,Silver,No,Medium,2025-06-09
+C056,Customer_56,39,Female,Kolkata,East,Designer,Home Decor,Lamp,2025-04-15,4,3050,12200,UPI,Online,Regular,Silver,No,Medium,2025-05-28
+C057,Customer_57,38,Male,Kolkata,East,Doctor,Electronics,Power Bank,2025-03-06,1,2776,2776,UPI,Store,Regular,Gold,Yes,High,2025-03-30
+C058,Customer_58,26,Female,Ahmedabad,West,Doctor,Home Decor,Lamp,2025-05-21,2,2387,4774,Cash,Online,Premium,Bronze,Yes,High,2025-06-01
+C059,Customer_59,47,Male,Chennai,South,Designer,Electronics,Power Bank,2025-01-30,1,2040,2040,Credit Card,Store,Budget,Silver,No,Medium,2025-03-25
+C060,Customer_60,42,Male,Ahmedabad,West,Manager,Home Decor,Wall Art,2025-02-07,4,4715,18860,Credit Card,Online,Regular,Silver,No,High,2025-02-25
+C061,Customer_61,27,Female,Mumbai,West,Manager,Grocery,Cooking Oil,2025-05-06,5,4950,24750,Cash,Store,Regular,Bronze,No,Medium,2025-07-05
+C062,Customer_62,44,Male,Pune,West,Student,Fashion,Shoes,2025-03-01,5,3337,16685,Cash,Store,Regular,Bronze,Yes,Medium,2025-03-04
+C063,Customer_63,47,Male,Bangalore,South,Designer,Grocery,Rice Pack,2025-05-15,4,1016,4064,Credit Card,Store,Budget,Gold,Yes,Medium,2025-07-05
+C064,Customer_64,42,Female,Chennai,South,Designer,Grocery,Coffee,2025-05-17,1,2891,2891,Cash,Online,Budget,Gold,Yes,High,2025-06-30
+C065,Customer_65,46,Male,Chennai,South,Designer,Fashion,Handbag,2025-01-26,4,1006,4024,Debit Card,Online,Premium,Silver,Yes,Medium,2025-02-18
+C066,Customer_66,54,Male,Pune,West,Teacher,Home Decor,Wall Art,2025-04-16,2,4551,9102,Credit Card,Online,Budget,Silver,Yes,Medium,2025-06-14
+C067,Customer_67,60,Male,Bangalore,South,Doctor,Fashion,Jacket,2025-03-07,3,3964,11892,Debit Card,Online,Premium,Silver,No,High,2025-03-27
+C068,Customer_68,48,Male,Kolkata,East,Teacher,Grocery,Coffee,2025-04-09,3,1831,5493,Cash,Store,Budget,Silver,No,Low,2025-06-02
+C069,Customer_69,36,Male,Kolkata,East,Manager,Grocery,Rice Pack,2025-05-08,5,601,3005,Debit Card,Online,Budget,Gold,No,High,2025-06-26
+C070,Customer_70,55,Female,Bangalore,South,Designer,Electronics,Earbuds,2025-01-09,3,3811,11433,Credit Card,Online,Regular,Silver,No,Low,2025-01-22
+C071,Customer_71,36,Female,Bangalore,South,Engineer,Grocery,Cooking Oil,2025-05-04,2,2305,4610,Cash,Online,Premium,Gold,No,High,2025-05-28
+C072,Customer_72,47,Female,Delhi,North,Designer,Home Decor,Lamp,2025-02-01,3,4595,13785,Debit Card,Store,Budget,Silver,Yes,High,2025-02-16
+C073,Customer_73,58,Female,Ahmedabad,West,Designer,Electronics,Bluetooth Speaker,2025-01-17,5,2013,10065,Debit Card,Store,Premium,Gold,Yes,Low,2025-02-06
+C074,Customer_74,42,Female,Ahmedabad,West,Student,Electronics,Earbuds,2025-02-04,2,4603,9206,Cash,Online,Regular,Bronze,Yes,Medium,2025-03-16
+C075,Customer_75,46,Male,Kolkata,East,Student,Grocery,Rice Pack,2025-04-24,3,1979,5937,UPI,Store,Budget,Bronze,No,Low,2025-05-20
+C076,Customer_76,59,Male,Chennai,South,Engineer,Fashion,Handbag,2025-02-24,4,950,3800,Debit Card,Online,Premium,Bronze,Yes,Low,2025-04-19
+C077,Customer_77,35,Male,Hyderabad,South,Teacher,Fashion,Shoes,2025-01-01,3,1408,4224,Debit Card,Online,Premium,Bronze,Yes,Low,2025-01-02
+C078,Customer_78,21,Male,Pune,West,Designer,Fashion,T-Shirt,2025-03-09,1,1627,1627,Cash,Online,Budget,Gold,No,Medium,2025-04-28
+C079,Customer_79,60,Female,Pune,West,Doctor,Electronics,Power Bank,2025-01-12,5,2014,10070,UPI,Online,Regular,Silver,No,High,2025-01-19
+C080,Customer_80,22,Male,Ahmedabad,West,Student,Home Decor,Lamp,2025-02-07,1,2838,2838,Debit Card,Store,Budget,Bronze,No,Medium,2025-03-12
+C081,Customer_81,46,Male,Kolkata,East,Doctor,Electronics,Earbuds,2025-04-21,5,1961,9805,Debit Card,Store,Regular,Silver,Yes,Medium,2025-05-19
+C082,Customer_82,23,Male,Pune,West,Engineer,Grocery,Cooking Oil,2025-01-18,2,4085,8170,Cash,Online,Budget,Bronze,No,Low,2025-02-23
+C083,Customer_83,21,Female,Mumbai,West,Manager,Grocery,Rice Pack,2025-04-19,4,3096,12384,Debit Card,Store,Premium,Bronze,Yes,Low,2025-06-01
+C084,Customer_84,25,Female,Ahmedabad,West,Manager,Fashion,Handbag,2025-04-05,3,4756,14268,Credit Card,Store,Budget,Bronze,Yes,High,2025-06-04
+C085,Customer_85,40,Male,Chennai,South,Teacher,Electronics,Smart Watch,2025-03-28,3,2731,8193,Credit Card,Store,Premium,Gold,Yes,Low,2025-05-15
+C086,Customer_86,41,Female,Hyderabad,South,Designer,Home Decor,Vase,2025-02-10,4,2992,11968,Debit Card,Online,Premium,Gold,Yes,High,2025-02-14
+C087,Customer_87,44,Female,Delhi,North,Teacher,Grocery,Coffee,2025-04-24,4,4178,16712,UPI,Store,Regular,Gold,No,High,2025-06-07
+C088,Customer_88,18,Male,Ahmedabad,West,Student,Grocery,Rice Pack,2025-01-15,2,3437,6874,Credit Card,Online,Regular,Silver,No,Low,2025-01-16
+C089,Customer_89,32,Female,Ahmedabad,West,Engineer,Home Decor,Wall Art,2025-05-17,2,3314,6628,Cash,Online,Regular,Gold,No,Low,2025-07-12
+C090,Customer_90,43,Male,Pune,West,Student,Home Decor,Vase,2025-01-30,4,2571,10284,Credit Card,Store,Budget,Silver,Yes,Medium,2025-03-26
+C091,Customer_91,23,Female,Delhi,North,Student,Fashion,Jacket,2025-05-15,5,3480,17400,Debit Card,Online,Regular,Gold,Yes,High,2025-06-25
+C092,Customer_92,24,Male,Delhi,North,Student,Fashion,T-Shirt,2025-03-02,3,1409,4227,Credit Card,Online,Budget,Gold,Yes,Low,2025-04-21
+C093,Customer_93,27,Female,Ahmedabad,West,Engineer,Home Decor,Vase,2025-03-22,5,2847,14235,Cash,Store,Budget,Silver,No,High,2025-03-26
+C094,Customer_94,21,Female,Pune,West,Student,Electronics,Bluetooth Speaker,2025-01-10,4,3902,15608,UPI,Online,Budget,Bronze,No,Medium,2025-02-17
+C095,Customer_95,27,Male,Mumbai,West,Doctor,Home Decor,Wall Art,2025-05-09,3,4096,12288,UPI,Store,Budget,Gold,Yes,Low,2025-05-25
+C096,Customer_96,42,Female,Ahmedabad,West,Student,Home Decor,Wall Art,2025-03-14,3,3254,9762,UPI,Store,Premium,Silver,Yes,High,2025-04-27
+C097,Customer_97,23,Male,Kolkata,East,Student,Grocery,Cooking Oil,2025-03-27,5,1431,7155,Debit Card,Store,Premium,Bronze,Yes,Medium,2025-05-02
+C098,Customer_98,50,Female,Kolkata,East,Engineer,Grocery,Snacks Pack,2025-04-19,5,965,4825,Debit Card,Store,Premium,Gold,No,Medium,2025-05-02
+C099,Customer_99,50,Male,Hyderabad,South,Designer,Fashion,Shoes,2025-01-26,1,2623,2623,Debit Card,Online,Budget,Silver,Yes,Low,2025-02-07
+C100,Customer_100,46,Female,Bangalore,South,Designer,Home Decor,Lamp,2025-03-02,4,3184,12736,Cash,Online,Budget,Gold,No,Medium,2025-04-29
